@@ -1,11 +1,15 @@
 import fs from "fs/promises";
+import os from "os";
 import path from "path";
 import { hashPassword, getSessionUserId, toPublicUser } from "./auth";
 import type { DatabaseSchema, PublicUser, User } from "./types";
 
-const DATA_DIR = path.join(process.cwd(), "data");
+const RUNTIME_ROOT = process.env.VERCEL
+  ? path.join(os.tmpdir(), "keuneun-namu-daycare")
+  : process.cwd();
+const DATA_DIR = path.join(RUNTIME_ROOT, "data");
 const DB_FILE = path.join(DATA_DIR, "db.json");
-const PUBLIC_UPLOADS_DIR = path.join(process.cwd(), "uploads", "public");
+const PUBLIC_UPLOADS_DIR = path.join(RUNTIME_ROOT, "uploads", "public");
 
 let writeQueue: Promise<unknown> = Promise.resolve();
 

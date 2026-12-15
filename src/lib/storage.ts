@@ -1,9 +1,13 @@
 import fs from "fs/promises";
+import os from "os";
 import path from "path";
 import crypto from "crypto";
 import type { AssetType } from "./types";
 
-const UPLOADS_ROOT = path.join(process.cwd(), "uploads");
+const RUNTIME_ROOT = process.env.VERCEL
+  ? path.join(os.tmpdir(), "keuneun-namu-daycare")
+  : process.cwd();
+const UPLOADS_ROOT = path.join(RUNTIME_ROOT, "uploads");
 
 const ALLOWED_EXTENSIONS: Record<
   "image" | "video" | "file",
