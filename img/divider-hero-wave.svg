@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none" width="1440" height="120" role="presentation">
+  <!-- Back soft sage layer -->
+  <path d="M0,56 C240,110 480,10 760,64 C1040,118 1260,34 1440,58 L1440,120 L0,120 Z" fill="#E8F0E4" opacity="0.7"/>
+  <!-- Front warm cream page canvas layer -->
+  <path d="M0,78 C280,28 540,118 860,72 C1120,34 1300,88 1440,68 L1440,120 L0,120 Z" fill="#FDFBF7"/>
+</svg>

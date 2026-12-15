@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200" role="presentation">
+  <!-- Warm pastel sunshine -->
+  <g transform="translate(260, 62)">
+    <circle cx="0" cy="0" r="28" fill="#F4C95D" opacity="0.35"/>
+    <circle cx="0" cy="0" r="19" fill="#F4C95D" opacity="0.65"/>
+    <g stroke="#F4C95D" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <line x1="0" y1="-36" x2="0" y2="-45"/>
+      <line x1="0" y1="36" x2="0" y2="45"/>
+      <line x1="-36" y1="0" x2="-45" y2="0"/>
+      <line x1="36" y1="0" x2="45" y2="0"/>
+      <line x1="-26" y1="-26" x2="-32" y2="-32"/>
+      <line x1="26" y1="-26" x2="32" y2="-32"/>
+      <line x1="-26" y1="26" x2="-32" y2="32"/>
+      <line x1="26" y1="26" x2="32" y2="32"/>
+    </g>
+  </g>
+
+  <!-- Soft storybook cloud 1 -->
+  <path d="M56,122 C42,122 32,112 32,100 C32,88 42,79 54,79 C58,64 72,54 88,54 C106,54 121,66 124,83 C136,84 146,93 146,105 C146,115 137,122 126,122 Z" fill="#FFFFFF" stroke="#E6EDE2" stroke-width="2" opacity="0.9"/>
+
+  <!-- Soft storybook cloud 2 -->
+  <path d="M188,162 C178,162 170,155 170,146 C170,137 178,131 187,131 C191,120 202,113 214,113 C227,113 238,122 241,134 C250,135 257,142 257,150 C257,157 251,162 243,162 Z" fill="#FFFFFF" stroke="#E6EDE2" stroke-width="2" opacity="0.85"/>
+</svg>

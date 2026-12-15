@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="presentation">
+  <!-- Subtle floating botanical leaves watermark (recommended CSS opacity: 0.12 - 0.18) -->
+  <g fill="none" stroke="#4A7C59" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+    <!-- Main curving stem -->
+    <path d="M40,295 C95,220 155,155 255,48"/>
+    <!-- Left leaves -->
+    <path d="M98,220 C68,200 54,166 72,148 C92,150 112,186 98,220 Z" fill="#7FB069" fill-opacity="0.35"/>
+    <path d="M148,164 C118,144 108,110 128,94 C148,98 164,132 148,164 Z" fill="#7FB069" fill-opacity="0.3"/>
+    <path d="M202,106 C176,90 172,62 190,50 C206,56 216,82 202,106 Z" fill="#9BC986" fill-opacity="0.35"/>
+    <!-- Right leaves -->
+    <path d="M126,192 C164,196 196,178 202,154 C182,144 146,162 126,192 Z" fill="#4A7C59" fill-opacity="0.25"/>
+    <path d="M178,134 C214,138 244,120 250,98 C230,90 196,106 178,134 Z" fill="#7FB069" fill-opacity="0.28"/>
+    <!-- Top bud -->
+    <path d="M255,48 C264,26 286,20 294,30 C292,48 274,56 255,48 Z" fill="#9BC986" fill-opacity="0.4"/>
+  </g>
+  <!-- Warm tiny dots / berries -->
+  <circle cx="242" cy="158" r="5" fill="#F4C95D" opacity="0.55"/>
+  <circle cx="256" cy="172" r="3.5" fill="#F2A65A" opacity="0.45"/>
+  <circle cx="88" cy="112" r="4" fill="#F4C95D" opacity="0.5"/>
+</svg>

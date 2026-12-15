@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>크는나무 어린이집 — 배경 이미지 & 디자인 에셋 시안 프리뷰</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+  <style>
+    :root {
+      --forest: #4A7C59;
+      --forest-dark: #2F4F3B;
+      --sprout: #7FB069;
+      --sunshine: #F4C95D;
+      --apricot: #F2A65A;
+      --cream: #FDFBF7;
+      --sage: #F2F6F0;
+      --sand: #F7F3EA;
+      --earth: #2F2A24;
+      --muted: #6B665F;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+      color: var(--earth);
+      background-color: var(--cream);
+      background-image: url('./bg-paper-texture.svg');
+      background-repeat: repeat;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Header Preview */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(253, 251, 247, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(74, 124, 89, 0.12);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--earth);
+    }
+
+    .nav-btn {
+      background: var(--forest);
+      color: #fff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    /* Hero Preview */
+    .hero-wrap {
+      position: relative;
+      overflow: hidden;
+      min-height: 540px;
+      display: flex;
+      align-items: center;
+      background-size: cover;
+      background-position: center right;
+      transition: background-image 0.4s ease;
+    }
+
+    .hero-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(253, 251, 247, 0.92) 0%, rgba(253, 251, 247, 0.72) 40%, rgba(253, 251, 247, 0.05) 75%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 520px;
+      padding: 64px 0 110px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(127, 176, 105, 0.18);
+      color: var(--forest-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero-content h1 {
+      font-size: 40px;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      color: var(--forest-dark);
+      margin-bottom: 16px;
+    }
+
+    .hero-content p {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      background: var(--forest);
+      color: #fff;
+      border: none;
+      padding: 13px 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--forest-dark);
+      border: 1.5px solid rgba(74, 124, 89, 0.35);
+      padding: 12px 22px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .hero-toggle {
+      position: absolute;
+      right: 28px;
+      top: 24px;
+      z-index: 5;
+      display: flex;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.88);
+      padding: 6px;
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(47, 42, 36, 0.08);
+    }
+
+    .hero-toggle button {
+      border: none;
+      background: transparent;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .hero-toggle button.active {
+      background: var(--forest);
+      color: #fff;
+    }
+
+    .hero-wave {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      width: 100%;
+      height: 76px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    /* Sections */
+    section {
+      position: relative;
+      padding: 64px 0;
+      overflow: hidden;
+    }
+
+    .section-sage { background: var(--sage); }
+    .section-sand { background: var(--sand); }
+
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-header small {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--forest);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: 28px;
+      color: var(--forest-dark);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(47, 42, 36, 0.05);
+      border: 1px solid rgba(74, 124, 89, 0.1);
+    }
+
+    .card h3 {
+      font-size: 17px;
+      margin-top: 14px;
+      margin-bottom: 4px;
+      color: var(--forest-dark);
+    }
+
+    .card p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .preview-box {
+      border-radius: 14px;
+      background: var(--cream);
+      border: 1px dashed rgba(74, 124, 89, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      min-height: 170px;
+      overflow: hidden;
+    }
+
+    .preview-box.dark {
+      background: var(--forest-dark);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .preview-box img {
+      max-width: 100%;
+      max-height: 220px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    .full-img {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Subpage banner preview */
+    .subpage-banner {
+      position: relative;
+      height: 220px;
+      border-radius: 22px;
+      overflow: hidden;
+      background: url('./banner-subpage-nature.jpg') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px solid rgba(74, 124, 89, 0.14);
+      box-shadow: 0 10px 28px rgba(47, 42, 36, 0.06);
+    }
+
+    .subpage-banner h3 {
+      font-size: 30px;
+      color: var(--forest-dark);
+      margin-bottom: 6px;
+    }
+
+    .subpage-banner p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Decorative watermark placement */
+    .bg-leaf-right {
+      position: absolute;
+      right: -24px;
+      top: 20px;
+      width: 240px;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+
+    .bg-cloud-left {
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      width: 220px;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    /* Color swatches */
+    .swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .swatch {
+      background: #fff;
+      border-radius: 14px;
+      padding: 10px;
+      width: 132px;
+      border: 1px solid rgba(47, 42, 36, 0.08);
+      font-size: 12px;
+    }
+
+    .swatch-color {
+      height: 48px;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    /* Footer preview */
+    .footer-hills-wrap {
+      line-height: 0;
+      background: var(--sand);
+    }
+
+    .footer-hills-wrap img {
+      width: 100%;
+      height: 110px;
+      object-fit: cover;
+      display: block;
+    }
+
+    footer {
+      background: var(--forest-dark);
+      color: rgba(253, 251, 247, 0.85);
+      padding: 36px 0 48px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .footer-meta {
+      font-size: 13.5px;
+      color: rgba(253, 251, 247, 0.72);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero-content h1 { font-size: 28px; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Preview -->
+  <header>
+    <div class="container nav-inner">
+      <img src="./logo-horizontal.svg" alt="크는나무 어린이집" height="52" />
+      <nav class="nav-links">
+        <span>어린이집 소개</span>
+        <span>보육 프로그램</span>
+        <span>크는나무 소식</span>
+        <span>우리 아이들</span>
+        <span>소통 &amp; 자료실</span>
+      </nav>
+      <button class="nav-btn">학부모 로그인</button>
+    </div>
+  </header>
+
+  <!-- Hero Section Mockup -->
+  <div id="hero" class="hero-wrap" style="background-image: url('./hero-main-storybook.jpg');">
+    <div class="hero-toggle">
+      <button id="btn-storybook" class="active" onclick="setHero('storybook')">시안 1: 동화풍 일러스트</button>
+      <button id="btn-classroom" onclick="setHero('classroom')">시안 2: 자연광 보육실</button>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge">햇살 아래 스스로 자라는 자연 친화 보육공간</span>
+        <h1>아이의 하루가<br />푸른 숲처럼 자라나는 곳,<br />크는나무 어린이집</h1>
+        <p>따뜻한 자연과 놀이 속에서 아이 스스로 호기심을 키우고, 학부모님과 매일의 성장을 안전하게 함께 나눕니다.</p>
+        <div class="hero-actions">
+          <button class="btn-primary">입학 상담 안내</button>
+          <button class="btn-outline">시설 둘러보기</button>
+        </div>
+      </div>
+    </div>
+
+    <img class="hero-wave" src="./divider-hero-wave.svg" alt="" />
+  </div>
+
+  <!-- 1. Brand Logos -->
+  <section>
+    <img class="bg-leaf-right" src="./decor-botanical-leaves.svg" alt="" />
+    <div class="container">
+      <div class="section-header">
+        <small>01 · Brand Identity &amp; Logos</small>
+        <h2>크는나무 어린이집 로고 시안</h2>
+        <p>웹 헤더·푸터·파비콘·인쇄물에 바로 활용할 수 있는 벡터 SVG 3종 및 심볼 일러스트 시안입니다.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="preview-box">
+            <img src="./logo-emblem-concept.jpg" alt="심볼 일러스트 시안" />
+          </div>
+          <h3>심볼 일러스트 시안</h3>
+          <p><code>logo-emblem-concept.jpg</code> · SNS 프로필, 원복/가방, 홍보물용</p>
+        </div>
+
+        <div class="card">
+          <div class="preview-box">
+            <img src="./logo-horizontal.svg" alt="가로형 로고" />
+          </div>
+          <h3>헤더용 가로형 로고 (SVG)</h3>
+          <p><code>logo-horizontal.svg</code> · 밝은 배경 상단 네비게이션</p>
+        </div>
+
+        <div class="card">
+          <div class="preview-box dark">
+            <img src="./logo-white.svg" alt="화이트 로고" />
+          </div>
+          <h3>푸터용 화이트 로고 (SVG)</h3>
+          <p><code>logo-white.svg</code> · 딥 포레스트 어두운 배경 전용</p>
+        </div>
+      </div>
+
+      <div class="swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#4A7C59"></div><strong>Forest Green</strong><br>#4A7C59</div>
+        <div class="swatch"><div class="swatch-color" style="background:#7FB069"></div><strong>Soft Sprout</strong><br>#7FB069</div>
+        <div class="swatch"><div class="swatch-color" style="background:#F4C95D"></div><strong>Sunshine</strong><br>#F4C95D</div>
+        <div class="swatch"><div class="swatch-color" style="background:#F2A65A"></div><strong>Warm Apricot</strong><br>#F2A65A</div>
+        <div class="swatch"><div class="swatch-color" style="background:#FDFBF7"></div><strong>Warm Cream</strong><br>#FDFBF7</div>
+        <div class="swatch"><div class="swatch-color" style="background:#F2F6F0"></div><strong>Soft Sage</strong><br>#F2F6F0</div>
+        <div class="swatch"><div class="swatch-color" style="background:#2F4F3B"></div><strong>Deep Forest</strong><br>#2F4F3B</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Subpage Banner & Hero Gallery -->
+  <section class="section-sage">
+    <img class="bg-cloud-left" src="./decor-clouds-sun.svg" alt="" />
+    <div class="container">
+      <div class="section-header">
+        <small>02 · Hero &amp; Subpage Backgrounds</small>
+        <h2>서브페이지 배너 &amp; 히어로 원본 시안</h2>
+        <p>서브페이지 상단 타이틀 가독성을 높인 수채화 파노라마 배너와 히어로 슬라이드 2종입니다.</p>
+      </div>
+
+      <div class="subpage-banner" style="margin-bottom: 28px;">
+        <h3>우리 아이들 · 사진첩</h3>
+        <p>햇살 가득한 크는나무에서의 소중한 하루를 기록합니다</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <img class="full-img" src="./hero-main-storybook.jpg" alt="동화풍 히어로" />
+          <h3>히어로 슬라이드 1 — 동화풍 숲 정원</h3>
+          <p><code>hero-main-storybook.jpg</code> · 좌측 텍스트 여백 확보, 따뜻한 수채화 톤</p>
+        </div>
+        <div class="card">
+          <img class="full-img" src="./hero-classroom-sunlight.jpg" alt="자연광 보육실 히어로" />
+          <h3>히어로 슬라이드 2 — 자연광 원목 보육실</h3>
+          <p><code>hero-classroom-sunlight.jpg</code> · 원아 얼굴 미노출(초상권 안전) 신뢰형 컷</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Botanical, Hill & Icon Assets -->
+  <section class="section-sand">
+    <div class="container">
+      <div class="section-header">
+        <small>03 · Botanical, Hill &amp; Icon Assets</small>
+        <h2>섹션용 보타니컬 · 언덕 · 반 성장 아이콘 에셋</h2>
+        <p>페이지 여백 워터마크, 반별 아이콘(새싹·잎새·줄기·열매), 수채화 그래픽 요소 시트입니다.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <img class="full-img" src="./decor-botanical-watercolor-set.jpg" alt="보타니컬 수채화 에셋 시트" />
+          <h3>수채화 보타니컬·언덕 에셋 7종 시트</h3>
+          <p><code>decor-botanical-watercolor-set.jpg</code> · 새싹, 나뭇잎, 햇살, 구름, 작은 새, 야생화, 나무 언덕</p>
+        </div>
+
+        <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; gap:16px;">
+          <div>
+            <div class="preview-box" style="min-height:130px;">
+              <img src="./icons-growth-stages.svg" alt="성장 단계 아이콘" />
+            </div>
+            <h3>연령별 반 아이콘 (새싹·잎새·줄기·열매)</h3>
+            <p><code>icons-growth-stages.svg</code> · 보육 프로그램 반 소개 카드용</p>
+          </div>
+          <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:12px;">
+            <div class="preview-box" style="min-height:100px; padding:10px;">
+              <img src="./logo-symbol.svg" alt="심볼" style="max-height:76px;" />
+            </div>
+            <div class="preview-box" style="min-height:100px; padding:10px;">
+              <img src="./decor-botanical-leaves.svg" alt="나뭇잎 워터마크" style="max-height:76px;" />
+            </div>
+            <div class="preview-box" style="min-height:100px; padding:10px;">
+              <img src="./decor-clouds-sun.svg" alt="구름과 햇살" style="max-height:76px;" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Hill Silhouette Preview -->
+  <div class="footer-hills-wrap">
+    <img src="./divider-footer-hills.svg" alt="언덕 구분선" />
+  </div>
+  <footer>
+    <div class="container footer-inner">
+      <img src="./logo-white.svg" alt="크는나무 어린이집" height="54" />
+      <div class="footer-meta">
+        <div><strong>크는나무 어린이집</strong> · 배경 디자인 &amp; 에셋 시안 프리뷰</div>
+        <div><code>divider-footer-hills.svg</code> + <code>logo-white.svg</code> 조합 예시</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setHero(mode) {
+      const hero = document.getElementById('hero');
+      const btnStory = document.getElementById('btn-storybook');
+      const btnClass = document.getElementById('btn-classroom');
+      if (mode === 'storybook') {
+        hero.style.backgroundImage = "url('./hero-main-storybook.jpg')";
+        btnStory.classList.add('active');
+        btnClass.classList.remove('active');
+      } else {
+        hero.style.backgroundImage = "url('./hero-classroom-sunlight.jpg')";
+        btnClass.classList.add('active');
+        btnStory.classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# local runtime data (keep sample seed code in src)
+/uploads/
+/data/db.json
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local

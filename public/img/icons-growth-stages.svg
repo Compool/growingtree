@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120" role="img" aria-label="크는나무 성장 단계 아이콘 (새싹·잎새·줄기·열매)">
+  <!-- 1. 새싹반 (Sprout) -->
+  <g transform="translate(10, 10)">
+    <rect x="0" y="0" width="100" height="100" rx="24" fill="#F2F6F0"/>
+    <path d="M32 76 C42 69, 58 69, 68 76" stroke="#8C6D4F" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M50 72 L50 48" stroke="#4A7C59" stroke-width="4" stroke-linecap="round"/>
+    <path d="M50 52 C49 36, 66 28, 74 34 C74 46, 62 54, 50 52 Z" fill="#7FB069"/>
+    <path d="M50 56 C48 42, 32 36, 26 42 C26 52, 38 58, 50 56 Z" fill="#9BC986"/>
+  </g>
+
+  <!-- 2. 잎새반 (Leaf) -->
+  <g transform="translate(130, 10)">
+    <rect x="0" y="0" width="100" height="100" rx="24" fill="#F7F3EA"/>
+    <path d="M28 74 C36 42, 58 24, 76 26 C74 52, 58 72, 28 74 Z" fill="#7FB069"/>
+    <path d="M28 74 C44 58, 58 44, 70 32" stroke="#FDFBF7" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M44 58 L42 46" stroke="#FDFBF7" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M54 48 L64 46" stroke="#FDFBF7" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 3. 줄기반 (Growing Tree) -->
+  <g transform="translate(250, 10)">
+    <rect x="0" y="0" width="100" height="100" rx="24" fill="#F2F6F0"/>
+    <circle cx="40" cy="44" r="15" fill="#9BC986"/>
+    <circle cx="60" cy="44" r="15" fill="#7FB069"/>
+    <circle cx="50" cy="34" r="17" fill="#4A7C59"/>
+    <path d="M46 78 L47 50 L53 50 L54 78 Z" fill="#8C6D4F"/>
+    <path d="M32 78 L68 78" stroke="#7FB069" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. 열매반 (Fruit / Harvest) -->
+  <g transform="translate(370, 10)">
+    <rect x="0" y="0" width="100" height="100" rx="24" fill="#FEF8E7"/>
+    <circle cx="50" cy="58" r="22" fill="#F2A65A"/>
+    <circle cx="43" cy="52" r="5" fill="#FCE38A" opacity="0.6"/>
+    <path d="M50 36 C50 28, 54 24, 58 22" stroke="#8C6D4F" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <path d="M51 32 C54 22, 68 20, 72 26 C68 34, 58 36, 51 32 Z" fill="#7FB069"/>
+  </g>
+</svg>

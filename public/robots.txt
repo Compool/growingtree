@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /albums
+Disallow: /videos
+Disallow: /admin
+Disallow: /api/media/private/

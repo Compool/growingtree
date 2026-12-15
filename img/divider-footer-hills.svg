@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 160" preserveAspectRatio="none" width="1440" height="160" role="presentation">
+  <!-- Distant gentle sage hill -->
+  <path d="M0,104 C220,44 460,52 720,96 C980,140 1220,62 1440,86 L1440,160 L0,160 Z" fill="#C9DEC0"/>
+
+  <!-- Small storybook trees on distant hill -->
+  <g fill="#7FB069" opacity="0.85">
+    <circle cx="195" cy="54" r="14"/>
+    <circle cx="208" cy="60" r="10"/>
+    <rect x="193" y="65" width="4" height="14" rx="2" fill="#8C6D4F"/>
+
+    <circle cx="1220" cy="62" r="16"/>
+    <circle cx="1236" cy="68" r="12"/>
+    <circle cx="1206" cy="69" r="11"/>
+    <rect x="1218" y="74" width="4.5" height="16" rx="2" fill="#8C6D4F"/>
+
+    <circle cx="1272" cy="70" r="11"/>
+    <rect x="1270" y="78" width="3.5" height="11" rx="1.5" fill="#8C6D4F"/>
+  </g>
+
+  <!-- Mid meadow hill -->
+  <path d="M0,118 C320,76 620,136 960,92 C1180,64 1340,98 1440,108 L1440,160 L0,160 Z" fill="#6F9F64"/>
+
+  <!-- Deep forest footer base -->
+  <path d="M0,132 C280,106 580,146 920,122 C1160,106 1320,124 1440,118 L1440,160 L0,160 Z" fill="#2F4F3B"/>
+</svg>
