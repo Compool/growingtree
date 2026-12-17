@@ -55,15 +55,15 @@ export function Footer() {
               </h4>
               <p className="flex items-start gap-2">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sprout" />
-                <span>{settings?.address || "서울특별시 양천구 목동동로 123 크는나무 빌딩 1~2층"}</span>
+                <span>{settings?.address || "서울특별시 강서구 가로공원로84길 42 (화곡동)"}</span>
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="h-4 w-4 shrink-0 text-sprout" />
-                <span>{settings?.phone || "02-1234-5678"}</span>
+                <span>{settings?.phone || "02-2699-9424"}</span>
               </p>
               <p className="flex items-center gap-2">
                 <Clock className="h-4 w-4 shrink-0 text-sprout" />
-                <span>{settings?.operatingHours || "평일 07:30 ~ 19:30"}</span>
+                <span>{settings?.operatingHours || "평일 07:30 ~ 19:30 (연장보육 19:30까지 운영)"}</span>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="h-4 w-4 shrink-0 text-sprout" />

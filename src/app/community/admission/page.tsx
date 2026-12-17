@@ -72,7 +72,7 @@ export default function AdmissionPage() {
               전화 상담 안내
             </div>
             <p className="mt-2 text-2xl font-extrabold text-forest">
-              {settings?.phone || "02-1234-5678"}
+              {settings?.phone || "02-2699-9424"}
             </p>
             <p className="mt-1 text-xs text-muted">
               상담 가능 시간: 평일 10:00 ~ 17:00 (점심시간 12:00~13:00 제외)

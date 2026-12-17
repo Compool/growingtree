@@ -28,6 +28,19 @@ export async function POST(request: Request) {
       return NextResponse.json({ ok: true, user: null });
     }
 
+    if (action === "verify_admin_gate") {
+      const password = String(body.password || "");
+      const db = await readDb();
+      const adminUser = db.users.find((u) => u.role === "admin");
+      if (!adminUser || !verifyPassword(password, adminUser.passwordHash)) {
+        return NextResponse.json(
+          { error: "관리자 비밀번호가 올바르지 않습니다." },
+          { status: 401 }
+        );
+      }
+      return NextResponse.json({ ok: true });
+    }
+
     if (action === "login") {
       const email = String(body.email || "").trim().toLowerCase();
       const password = String(body.password || "");

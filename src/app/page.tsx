@@ -490,11 +490,11 @@ export default function HomePage() {
               <div className="mt-3 space-y-1.5 text-sm text-earth/85">
                 <p className="flex items-center gap-2">
                   <MapPin className="h-4 w-4 text-forest" />
-                  {settings?.address || "서울특별시 양천구 목동동로 123 크는나무 빌딩 1~2층"}
+                  {settings?.address || "서울특별시 강서구 가로공원로84길 42 (화곡동)"}
                 </p>
                 <p className="flex items-center gap-2">
                   <Phone className="h-4 w-4 text-forest" />
-                  {settings?.phone || "02-1234-5678"} ({settings?.operatingHours || "평일 07:30 ~ 19:30"})
+                  {settings?.phone || "02-2699-9424"} ({settings?.operatingHours || "평일 07:30 ~ 19:30 (연장보육 19:30까지 운영)"})
                 </p>
               </div>
             </div>

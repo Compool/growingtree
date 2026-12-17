@@ -31,10 +31,10 @@ export function PrivateMediaGate({ title }: { title: string }) {
         <div className="mt-5 rounded-2xl bg-sand p-4 text-left text-xs leading-relaxed text-earth">
           <div className="flex items-center gap-1.5 font-extrabold text-forest-dark">
             <ShieldCheck className="h-4 w-4 text-forest" />
-            체험용 테스트 계정 안내
+            이용 안내
           </div>
           <p className="mt-1">
-            로그인 페이지에서 <strong>원장 / 교사 / 승인 학부모</strong> 버튼으로 1클릭 로그인하여 사진첩 다중 업로드, 동영상 스트리밍, 관리자 승인 기능을 바로 체험해 보실 수 있습니다.
+            재원 학부모님께서는 로그인 또는 회원가입 후 원장님 승인을 거쳐 이용하실 수 있으며, 원장·교직원 및 권한별 화면 확인은 로그인 화면의 <strong>관리자</strong> 버튼에서 비밀번호 인증 후 이용 가능합니다.
           </p>
         </div>
 

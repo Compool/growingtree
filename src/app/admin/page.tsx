@@ -108,7 +108,7 @@ export default function AdminPage() {
               관리자 로그인이 필요합니다
             </h2>
             <p className="mt-2 text-sm text-muted">
-              로그인 페이지에서 원장 또는 교사 테스트 계정으로 1클릭 로그인해 보세요.
+              로그인 페이지의 [관리자] 버튼에서 비밀번호 인증 후 원장 또는 교사 권한으로 로그인해 주세요.
             </p>
             <Link
               href="/auth"

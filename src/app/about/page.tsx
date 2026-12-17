@@ -4,9 +4,12 @@ import React, { useState } from "react";
 import {
   Bus,
   Clock,
+  ExternalLink,
   HeartHandshake,
   Leaf,
+  Map as MapIcon,
   MapPin,
+  Navigation,
   Phone,
   ShieldCheck,
   Sparkles,
@@ -50,6 +53,7 @@ const STAFF = [
 export default function AboutPage() {
   const { settings } = useApp();
   const [selectedFacility, setSelectedFacility] = useState<(typeof FACILITIES)[0] | null>(null);
+  const [mapMode, setMapMode] = useState<"interactive" | "naver_image">("interactive");
 
   return (
     <div>
@@ -200,57 +204,140 @@ export default function AboutPage() {
       {/* Location */}
       <section id="location" className="mx-auto max-w-6xl px-4 pb-8 sm:px-6">
         <div className="card-storybook p-7 sm:p-9">
-          <h2 className="text-2xl font-extrabold text-forest-dark">오시는 길</h2>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-2xl font-extrabold text-forest-dark">오시는 길</h2>
+              <p className="mt-1 text-xs text-muted">
+                크는나무어린이집 · 서울특별시 강서구 가로공원로84길 42 (화곡동)
+              </p>
+            </div>
+            <div className="inline-flex rounded-xl bg-sage p-1 text-xs font-bold">
+              <button
+                type="button"
+                onClick={() => setMapMode("interactive")}
+                className={`inline-flex items-center gap-1 rounded-lg px-3 py-1.5 transition ${
+                  mapMode === "interactive"
+                    ? "bg-white text-forest-dark shadow-xs"
+                    : "text-muted hover:text-forest-dark"
+                }`}
+              >
+                <MapIcon className="h-3.5 w-3.5" /> 실시간 지도
+              </button>
+              <button
+                type="button"
+                onClick={() => setMapMode("naver_image")}
+                className={`inline-flex items-center gap-1 rounded-lg px-3 py-1.5 transition ${
+                  mapMode === "naver_image"
+                    ? "bg-white text-forest-dark shadow-xs"
+                    : "text-muted hover:text-forest-dark"
+                }`}
+              >
+                <MapPin className="h-3.5 w-3.5" /> 네이버 약도
+              </button>
+            </div>
+          </div>
+
           <div className="mt-6 grid gap-6 md:grid-cols-2">
-            <div className="flex flex-col justify-between rounded-2xl bg-sage p-6">
-              <div className="space-y-3 text-sm text-earth">
+            <div className="flex flex-col justify-between gap-5 rounded-2xl bg-sage p-6">
+              <div className="space-y-3.5 text-sm text-earth">
                 <p className="flex items-start gap-2.5">
                   <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
                   <span>
                     <strong>주소:</strong>{" "}
-                    {settings?.address || "서울특별시 양천구 목동동로 123 크는나무 빌딩 1~2층"}
+                    {settings?.address || "서울특별시 강서구 가로공원로84길 42 (화곡동)"}
                   </span>
                 </p>
                 <p className="flex items-center gap-2.5">
                   <Phone className="h-5 w-5 shrink-0 text-forest" />
                   <span>
-                    <strong>전화:</strong> {settings?.phone || "02-1234-5678"}
+                    <strong>전화:</strong>{" "}
+                    <a
+                      href={`tel:${(settings?.phone || "02-2699-9424").replace(/[^0-9]/g, "")}`}
+                      className="font-semibold text-forest-dark hover:underline"
+                    >
+                      {settings?.phone || "02-2699-9424"}
+                    </a>
                   </span>
                 </p>
                 <p className="flex items-center gap-2.5">
                   <Clock className="h-5 w-5 shrink-0 text-forest" />
                   <span>
                     <strong>운영시간:</strong>{" "}
-                    {settings?.operatingHours || "평일 07:30 ~ 19:30"}
+                    {settings?.operatingHours || "평일 07:30 ~ 19:30 (연장보육 19:30까지 운영)"}
                   </span>
                 </p>
                 <p className="flex items-start gap-2.5">
                   <Bus className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
                   <span>
-                    <strong>교통 및 주차:</strong> 지하철 5호선 오목교역 도보 7분 / 원 앞 등·하원 안심 정차구역 및 건물 지하 방문 주차 1시간 무료
+                    <strong>교통 및 주차:</strong> 지하철 5호선 까치산역 4번 출구에서 784m / 원 앞 등·하원 안심 정차구역
                   </span>
                 </p>
               </div>
+
+              <div className="border-t border-forest/15 pt-4">
+                <div className="mb-2 text-xs font-extrabold text-forest-dark">
+                  지도 앱으로 바로 길찾기
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  <a
+                    href={`https://map.naver.com/p/search/${encodeURIComponent("서울특별시 강서구 가로공원로84길 42 크는나무어린이집")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-xl bg-[#03C75A] px-3.5 py-2 text-xs font-extrabold text-white shadow-xs transition hover:opacity-90"
+                  >
+                    <Navigation className="h-3.5 w-3.5" /> 네이버 지도
+                    <ExternalLink className="h-3 w-3 opacity-80" />
+                  </a>
+                  <a
+                    href={`https://map.kakao.com/link/map/${encodeURIComponent("크는나무어린이집")},37.5357463,126.8409441`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-xl bg-[#FEE500] px-3.5 py-2 text-xs font-extrabold text-[#191919] shadow-xs transition hover:opacity-90"
+                  >
+                    <MapPin className="h-3.5 w-3.5" /> 카카오맵
+                    <ExternalLink className="h-3 w-3 opacity-70" />
+                  </a>
+                  <a
+                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("서울특별시 강서구 가로공원로84길 42 크는나무어린이집")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-xl border border-forest/20 bg-white px-3.5 py-2 text-xs font-extrabold text-forest-dark shadow-xs transition hover:bg-cream"
+                  >
+                    구글 지도
+                    <ExternalLink className="h-3 w-3 opacity-70" />
+                  </a>
+                </div>
+              </div>
             </div>
 
-            <div className="relative flex min-h-[240px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-forest/15 bg-sand p-6 text-center">
-              <img
-                src="/img/banner-subpage-nature.jpg"
-                alt=""
-                className="absolute inset-0 h-full w-full object-cover opacity-45"
-              />
-              <div className="relative z-10 rounded-2xl bg-white/92 px-6 py-5 shadow-md">
-                <MapPin className="mx-auto h-8 w-8 text-forest" />
-                <div className="mt-2 font-display text-lg font-extrabold text-forest-dark">
-                  {settings?.daycareName || "크는나무 어린이집"}
-                </div>
-                <p className="mt-1 text-xs text-muted">
-                  자연생태공원 맞은편 1~2층 단독 출입구
-                </p>
-                <p className="mt-3 text-[11px] text-forest">
-                  * 실서비스 배포 시 카카오맵 / 네이버지도 API 키 연동 영역
-                </p>
-              </div>
+            <div className="relative min-h-[300px] overflow-hidden rounded-2xl border border-forest/15 bg-sand shadow-xs">
+              {mapMode === "interactive" ? (
+                <iframe
+                  title="크는나무어린이집 위치 지도"
+                  src="https://maps.google.com/maps?q=37.5357463,126.8409441(%ED%81%AC%EB%8A%94%EB%82%98%EB%AC%B4%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91)&z=17&hl=ko&output=embed"
+                  className="h-full min-h-[300px] w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              ) : (
+                <a
+                  href={`https://map.naver.com/p/search/${encodeURIComponent("서울특별시 강서구 가로공원로84길 42 크는나무어린이집")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group relative block h-full min-h-[300px] w-full"
+                  title="클릭하면 네이버 지도에서 크게 볼 수 있습니다"
+                >
+                  <img
+                    src="/img/map-location.jpg"
+                    alt="크는나무어린이집 네이버 지도 약도 (서울특별시 강서구 가로공원로84길 42)"
+                    className="h-full min-h-[300px] w-full object-cover transition duration-300 group-hover:scale-[1.02]"
+                  />
+                  <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-forest-dark/85 px-3 py-1.5 text-[11px] font-bold text-white shadow-md">
+                    네이버 지도 크게 보기 <ExternalLink className="h-3 w-3" />
+                  </span>
+                </a>
+              )}
             </div>
           </div>
         </div>

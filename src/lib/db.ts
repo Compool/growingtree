@@ -76,7 +76,7 @@ function buildSeedData(): DatabaseSchema {
         role: "admin",
         approvalStatus: "approved",
         fullName: "김나무 원장",
-        phone: "02-1234-5678",
+        phone: "02-2699-9424",
         createdAt: "2026-03-01T09:00:00.000Z",
       },
       {
@@ -417,7 +417,7 @@ function buildSeedData(): DatabaseSchema {
         isSecret: true,
         isApproved: true,
         replyContent:
-          "안녕하세요 지수 어머님! 평일 오전 10시 30분 또는 오후 4시에 방문 투어가 가능합니다. 편하신 시간에 원(02-1234-5678)으로 연락 주시거나 입학상담 메뉴에 남겨주시면 자세히 안내드리겠습니다.",
+          "안녕하세요 지수 어머님! 평일 오전 10시 30분 또는 오후 4시에 방문 투어가 가능합니다. 편하신 시간에 원(02-2699-9424)으로 연락 주시거나 입학상담 메뉴에 남겨주시면 자세히 안내드리겠습니다.",
         replyAuthor: "김나무 원장",
         repliedAt: "2026-12-14T02:10:00.000Z",
         createdAt: "2026-12-14T01:05:00.000Z",
@@ -534,8 +534,8 @@ function buildSeedData(): DatabaseSchema {
       directorName: "김나무",
       directorGreeting:
         "사랑하는 학부모님, 안녕하세요. 크는나무 어린이집 원장 김나무입니다.\n\n작은 씨앗이 따뜻한 햇살과 바람, 정성 어린 보살핌 속에서 단단한 나무로 자라나듯, 우리 아이들도 자신만의 속도와 빛깔로 건강하게 성장할 힘을 가지고 있습니다.\n\n크는나무 어린이집은 자연과 함께하는 숲·텃밭 놀이, 안전하고 청결한 보육 환경, 그리고 학부모님과의 투명한 소통을 최우선으로 삼아 아이들이 매일 아침 설레며 등원하는 행복한 배움터를 만들어가겠습니다.",
-      address: "서울특별시 양천구 목동동로 123 크는나무 빌딩 1~2층 (자연생태공원 옆)",
-      phone: "02-1234-5678",
+      address: "서울특별시 강서구 가로공원로84길 42 (화곡동)",
+      phone: "02-2699-9424",
       operatingHours: "평일 07:30 ~ 19:30 (연장보육 19:30까지 운영)",
       email: "hello@growingtree.kr",
       popupEnabled: true,
@@ -551,7 +551,7 @@ async function ensureSampleFiles(): Promise<void> {
   await fs.mkdir(PUBLIC_UPLOADS_DIR, { recursive: true });
   const samples: Record<string, string> = {
     "sample-newsletter-dec.txt":
-      "[크는나무 어린이집] 2026년 12월 3주차 가정통신문\n\n1. 겨울 숲 생태 산책 (12/17 목): 장갑·목도리·따뜻한 외투 준비\n2. 12월 생일잔치 (12/18 금): 12월 생일 친구 축하\n3. 크는나무 작은 음악회 (12/23 수): 오후 3시 유희실\n\n문의: 02-1234-5678",
+      "[크는나무 어린이집] 2026년 12월 3주차 가정통신문\n\n1. 겨울 숲 생태 산책 (12/17 목): 장갑·목도리·따뜻한 외투 준비\n2. 12월 생일잔치 (12/18 금): 12월 생일 친구 축하\n3. 크는나무 작은 음악회 (12/23 수): 오후 3시 유희실\n\n문의: 02-2699-9424",
     "sample-admission-form.txt":
       "[크는나무 어린이집] 입학원서 및 투약의뢰서 / 귀가동의서 서식 안내\n\n- 원아 성명 / 생년월일 / 주소\n- 보호자 성명 / 연락처 / 비상연락망\n- 알레르기 및 특이사항 기재\n- 영유아 초상권 및 개인정보 수집·이용 동의서\n\n* 작성 후 담임선생님께 제출해 주세요.",
     "sample-annual-plan.txt":
