@@ -34,7 +34,7 @@ export function PopupNotice() {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 w-[340px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-3xl border border-forest/20 bg-white shadow-2xl">
+    <div className="fixed bottom-24 right-4 z-50 w-[340px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-3xl border border-forest/20 bg-white shadow-2xl lg:bottom-5 lg:right-5">
       <div className="flex items-center justify-between bg-forest px-5 py-3.5 text-white">
         <div className="flex items-center gap-2 text-sm font-extrabold">
           <Megaphone className="h-4 w-4 text-sunshine" />

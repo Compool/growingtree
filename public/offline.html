@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>크는나무 어린이집 — 오프라인</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #FDFBF7;
+      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+      color: #2F2A24;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+    .card {
+      max-width: 360px;
+      width: 100%;
+      background: #fff;
+      border: 1px solid rgba(74, 124, 89, 0.16);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(47, 42, 36, 0.08);
+    }
+    img { width: 80px; height: 80px; border-radius: 20px; }
+    h1 { font-size: 20px; color: #2F4F3B; margin: 16px 0 8px; }
+    p { font-size: 14px; color: #6B665F; line-height: 1.6; margin: 0 0 22px; }
+    button {
+      background: #4A7C59;
+      color: #fff;
+      border: none;
+      border-radius: 14px;
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="/icons/icon-192.png" alt="크는나무 어린이집" />
+    <h1>인터넷 연결을 확인해 주세요</h1>
+    <p>크는나무 어린이집 앱의 최신 소식과 사진첩을 불러오려면 Wi-Fi 또는 모바일 데이터가 필요합니다.</p>
+    <button onclick="window.location.reload()">다시 시도하기</button>
+  </div>
+</body>
+</html>

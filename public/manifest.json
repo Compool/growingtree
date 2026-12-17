@@ -1,0 +1,52 @@
+{
+  "name": "크는나무 어린이집",
+  "short_name": "크는나무",
+  "description": "햇살 아래 스스로 자라는 자연 친화 보육공간 · 사진첩, 동영상, 식단표, 방명록, 자료실",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FDFBF7",
+  "theme_color": "#4A7C59",
+  "lang": "ko",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/img/logo-symbol.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "사진첩",
+      "short_name": "사진첩",
+      "url": "/albums",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "이달의 식단표",
+      "short_name": "식단표",
+      "url": "/news?tab=meals",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "자료실",
+      "short_name": "자료실",
+      "url": "/community/resources",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

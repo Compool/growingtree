@@ -16,3 +16,11 @@
 *.pem
 npm-debug.log*
 .env*.local
+
+# Capacitor native build artifacts
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/ios/App/Pods/
+

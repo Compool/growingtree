@@ -16,6 +16,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
@@ -24,6 +25,8 @@
     background-image: url("/img/bg-paper-texture.svg");
     background-repeat: repeat;
     color: #2F2A24;
+    overscroll-behavior-y: none;
+    padding-top: env(safe-area-inset-top);
     -webkit-font-smoothing: antialiased;
   }
 

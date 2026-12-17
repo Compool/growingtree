@@ -21,7 +21,7 @@ export function Footer() {
       </div>
 
       <footer className="bg-forest-dark text-cream/90">
-        <div className="mx-auto max-w-6xl px-4 pb-12 pt-6 sm:px-6">
+        <div className="mx-auto max-w-6xl px-4 pb-28 pt-6 sm:px-6 lg:pb-12">
           <div className="grid gap-8 md:grid-cols-3">
             <div>
               <img

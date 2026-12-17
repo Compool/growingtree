@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">크는나무 어린이집</string>
+    <string name="title_activity_main">크는나무 어린이집</string>
+    <string name="package_name">kr.growingtree.daycare</string>
+    <string name="custom_url_scheme">kr.growingtree.daycare</string>
+</resources>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>크는나무 어린이집</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #FDFBF7;
+      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+      color: #2F4F3B;
+      text-align: center;
+      padding: 24px;
+    }
+    .box { max-width: 340px; }
+    .dot {
+      width: 14px; height: 14px; border-radius: 999px; background: #4A7C59;
+      margin: 18px auto 0; animation: pulse 1.2s infinite ease-in-out;
+    }
+    @keyframes pulse { 0%,100% { opacity: 0.3; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.15); } }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    p { font-size: 13.5px; color: #6B665F; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>크는나무 어린이집</h1>
+    <p>서버 주소(CAPACITOR_SERVER_URL)에 연결 중입니다.<br />네트워크 연결을 확인하거나 앱을 다시 실행해 주세요.</p>
+    <div class="dot"></div>
+  </div>
+</body>
+</html>
